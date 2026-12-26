@@ -1,10 +1,10 @@
-# Termini di servizio — Gestione Spese
+# Termini di servizio — sSpese
 
 Ultimo aggiornamento: 19 dicembre 2026.
 
 Sviluppatore: Stev93.
 
-1. **Cos'è.** Gestione Spese è un'app per annotare spese ed entrate personali e famigliari.
+1. **Cos'è.** sSpese è un'app per annotare spese ed entrate personali e famigliari.
    Funziona sul telefono, senza account e senza server dello sviluppatore.
 2. **Licenza.** Acquistando l'app ottieni una licenza personale, non esclusiva e non
    trasferibile, per usarla sui dispositivi associati al tuo account Google Play.

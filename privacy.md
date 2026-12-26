@@ -1,14 +1,14 @@
-# Informativa privacy — Gestione Spese
+# Informativa privacy — sSpese
 
-Ultimo aggiornamento: 19 dicembre 2026.
+Ultimo aggiornamento: 26 dicembre 2026.
 
-Titolare: Stev93, sviluppatore di Gestione Spese. Contatto: [sr.devs93@gmail.com](mailto:sr.devs93@gmail.com).
+Titolare: Stev93, sviluppatore di sSpese. Contatto: [sr.devs93@gmail.com](mailto:sr.devs93@gmail.com).
 
 ## In breve
 
-Gestione Spese non ha server e non raccoglie dati. Movimenti, conti, categorie,
-estratti conto importati e modelli di intelligenza artificiale restano sul tuo
-telefono. Lo sviluppatore non vede né riceve alcun dato.
+sSpese non ha server. Movimenti, conti, categorie ed estratti conto importati restano
+sul tuo telefono: lo sviluppatore non li vede e non riceve alcun dato. La libreria di Google
+che legge scontrini e codici QR manda a Google solo dati tecnici (vedi più sotto).
 
 ## Dati sul dispositivo
 
@@ -23,14 +23,18 @@ telefono. Lo sviluppatore non vede né riceve alcun dato.
 - **Voce**: si usa prima il riconoscimento vocale sul telefono; se il telefono non
   ha la lingua italiana offline, il riconoscimento vocale di sistema (Google) può
   elaborare l'audio secondo le sue condizioni.
-- **Intelligenza artificiale**: facoltativa. Il modello (Gemma 4 di Google, licenza
-  Apache 2.0) si scarica una volta da Hugging Face e poi funziona senza internet;
-  le frasi non lasciano il telefono.
+- **Intelligenza artificiale**: facoltativa. Il modello sta in un'altra app di
+  Stev93, sHomeCore, e funziona senza internet: la frase da leggere passa direttamente da
+  un'app all'altra dentro il telefono e non viene conservata.
+
+- **Notifiche**: facoltative. Scadenze e budget si controllano sul telefono; gli importi
+  non compaiono a schermo bloccato, se nelle impostazioni di Android nascondi i
+  contenuti sensibili.
 
 ## Assistente di sistema (Gemini)
 
 Sui telefoni con Android 16 o superiore puoi chiedere a Gemini di registrare una spesa o di
-dirti saldi, spese del mese e conguaglio di famiglia. Succede solo se attivi Gestione Spese
+dirti saldi, spese del mese e conguaglio di famiglia. Succede solo se attivi sSpese
 nelle app collegate di Gemini e glielo chiedi tu. In quel caso i dati della richiesta e della
 risposta (per esempio importo e descrizione della spesa, o i totali richiesti) vengono
 elaborati da Gemini secondo l'informativa di Google. L'app non salva niente senza la tua
@@ -41,7 +45,8 @@ conferma. Senza Gemini attivo non esce nulla dal telefono.
 Se abbini altri telefoni (con un QR), i dispositivi si scambiano i dati
 direttamente, con messaggi cifrati da telefono a telefono, senza passare da
 server dello sviluppatore. Agli altri membri arrivano solo le spese marcate come
-famigliari, i versamenti di conguaglio e il totale annuo delle tue entrate. I tuoi
+famigliari, i versamenti di conguaglio e il totale annuo delle tue entrate; dei tuoi
+conti sanno quanti sono, non nome e saldo. I testi dell'estratto conto non escono. I tuoi
 altri dispositivi ricevono tutto.
 
 ## Backup
@@ -52,9 +57,17 @@ sviluppatore.
 
 ## Connessioni a internet
 
-L'app usa internet solo per scaricare, su tua richiesta, il modello di
-intelligenza artificiale. Non contiene pubblicità, analisi d'uso o tracciamento,
+I tuoi dati non passano da internet: la rete serve solo ai telefoni della famiglia per
+scambiarseli tra loro. L'app non contiene pubblicità, analisi d'uso o tracciamento,
 e non usa l'ID pubblicità.
+
+## Dati tecnici raccolti da Google
+
+Per leggere il testo degli scontrini e i codici QR l'app usa ML Kit di Google, che lavora sul
+telefono ma manda a Google dati tecnici sul suo funzionamento: modello del telefono, versione
+dell'app, tempi, errori e un codice dell'installazione. Non comprendono le immagini, i testi
+letti né le tue spese, e non si possono disattivare. Dettagli:
+https://developers.google.com/ml-kit/android-data-disclosure
 
 ## Acquisto
 
