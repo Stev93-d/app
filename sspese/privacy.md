@@ -1,6 +1,6 @@
 # Informativa privacy — sSpese
 
-Ultimo aggiornamento: 26 dicembre 2026.
+Ultimo aggiornamento: 28 dicembre 2026.
 
 Titolare: Stev93, sviluppatore di sSpese. Contatto: [sr.devs93@gmail.com](mailto:sr.devs93@gmail.com).
 
@@ -18,8 +18,9 @@ che legge scontrini e codici QR manda a Google solo dati tecnici (vedi più sott
 - **Estratti conto**: il file che scegli viene letto sul telefono; non viene caricato
   da nessuna parte.
 - **Scontrini**: scatti la foto o scegli una singola immagine dal selettore di sistema;
-  il testo viene letto sul telefono (ML Kit, offline). L'app non ha accesso alla tua
-  galleria.
+  il testo viene letto sul telefono, da sHomeCore se è installato, altrimenti da ML Kit.
+  Il testo letto resta nel database cifrato insieme al movimento, la foto no. L'app non ha
+  accesso alla tua galleria.
 - **Voce**: si usa prima il riconoscimento vocale sul telefono; se il telefono non
   ha la lingua italiana offline, il riconoscimento vocale di sistema (Google) può
   elaborare l'audio secondo le sue condizioni.

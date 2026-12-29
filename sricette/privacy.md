@@ -1,6 +1,6 @@
 # Informativa privacy — sRicette
 
-Ultimo aggiornamento: 26 dicembre 2026.
+Ultimo aggiornamento: 29 dicembre 2026.
 
 Titolare: Stev93, sviluppatore di sRicette. Contatto: [sr.devs93@gmail.com](mailto:sr.devs93@gmail.com).
 
@@ -17,12 +17,9 @@ né riceve le tue ricette.
 
 ## Chi legge le ricette
 
-Lo scegli tu nelle Impostazioni:
-
-- **Sul telefono**: Gemini Nano di Android o Gemma nell'app sHomeCore. Testi e foto non escono.
-- **Con una tua chiave** Gemini o Claude: il testo o le foto di quella ricetta vanno a Google o
-  ad Anthropic, secondo le condizioni del tuo account con loro. La chiave resta nell'archivio
-  protetto del telefono.
+Gemini Nano di Android, oppure il lettore di testo e Gemma nell'app sHomeCore, sul telefono:
+testi e foto non escono. Anche la ricerca delle ricette simili la fa sHomeCore. La lettura può
+finire mentre usi altro: una notifica dice a che punto è e quando la ricetta è pronta.
 
 Se aggiungi una ricetta da un link, l'app apre quella pagina come farebbe un browser.
 

@@ -1,6 +1,6 @@
 # Informativa privacy — sLista
 
-Ultimo aggiornamento: 26 dicembre 2026.
+Ultimo aggiornamento: 29 dicembre 2026.
 
 Titolare: Stev93, sviluppatore di sLista. Contatto: [sr.devs93@gmail.com](mailto:sr.devs93@gmail.com).
 
@@ -13,8 +13,10 @@ non raccoglie dati e non ha nemmeno il permesso di usare internet.
 
 - **Lista, negozi, prezzi, spese**: in un database sul telefono. Se in Android hai attivo il
   backup di Google, ne fa parte.
-- **Scontrini**: la foto la legge sul telefono l'app sHomeCore, se l'hai installata, e poi non
-  viene conservata. Restano il testo letto e quello che hai confermato.
+- **Scontrini**: la foto la legge sul telefono l'app sHomeCore, se l'hai installata, e si cancella
+  quando registri lo scontrino o lo scarti. Restano il testo letto, quello che hai confermato e
+  un diario tecnico delle ultime trenta letture (tempi, errori, modello del telefono).
+- **Notifiche**: facoltative. Dicono a che punto è la lettura di uno scontrino e quando è pronto.
 - **Voce**: la dettatura usa il riconoscimento vocale di Android, che può elaborare l'audio
   secondo le condizioni di Google.
 
